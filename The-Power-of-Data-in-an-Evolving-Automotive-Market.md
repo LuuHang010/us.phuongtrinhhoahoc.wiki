@@ -1,0 +1,2 @@
+As we navigate the fourth quarter, risks remain across the auto industry caused by the fallout from the United Auto Workers strike, a possible economic slowdown, and political uncertainty that’s putting downward pressure on consumer sentiment. In times like these, following the data is even more important—for us and our clients.
+[https://us.phuongtrinhhoahoc.com/the-power-of-data-in-an-evolving-automotive-market/](https://us.phuongtrinhhoahoc.com/the-power-of-data-in-an-evolving-automotive-market/)
