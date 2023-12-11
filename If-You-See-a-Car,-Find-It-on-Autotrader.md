@@ -1,0 +1,4 @@
+National Multi-Media Campaign Shows How Easy It Is to Find, Buy Any Car via Autotrader
+
+ATLANTA, Sept. 12, 2023 /PRNewswire/ — Comedian and entertainer Kenan Thompson stars in a new multi-media campaign released today by Autotrader, a Cox Automotive company. Inclusive of video, digital and social creative, the new campaign, “If You See a Car, Find It on Autotrader,” from global marketing agency 72andSunny New York addresses a universal issue for today’s car buyers: finding the car they want with pricing to fit their budget. The creative showcases Autotrader as the brand with the largest car inventory, enabling shoppers to easily find the new and used cars they see on TV, in movies, in their social feeds and in real life, all with pricing personalized to them.
+[https://us.phuongtrinhhoahoc.com/if-you-see-a-car-find-it-on-autotrader/](https://us.phuongtrinhhoahoc.com/if-you-see-a-car-find-it-on-autotrader/)
