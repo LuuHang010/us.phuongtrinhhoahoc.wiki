@@ -1,0 +1,4 @@
+The used car market has rapidly transformed in recent years under the weight of the COVID pandemic and constricted manufacturing. As vehicle inventories started to dwindle, new trends began to emerge in the preowned segment.
+
+On this episode of Inside Automotive, host Jim Fitzpatrick is joined by Karl Brauer, executive analyst at iSeeCars. Brauer is one of the leading customer experience experts in the retail automotive sector, evidenced by his work with major platforms, including Edmunds, Autotrader and Kelley Blue Book. For years, dealers have relied on his research to formulate strategies that drive success. Now, he shares his insights into the used car market and its response to the COVID pandemic.
+[https://us.phuongtrinhhoahoc.com/why-consumers-are-avoiding-the-used-car-market-karl-brauer/](https://us.phuongtrinhhoahoc.com/why-consumers-are-avoiding-the-used-car-market-karl-brauer/)
